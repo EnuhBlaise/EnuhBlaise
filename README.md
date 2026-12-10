@@ -9,9 +9,10 @@ Computational biologist and bioinformatics scientist. I build ML models, genome-
 My academic publications |[Google Scholar](https://scholar.google.com/citations?user=Ip7mrm0AAAAJ)|
 
 ### What I work on
+- **Biological sequences analysis:** analysing omics data. 
 - **Evaluation and verification:** benchmarks with known answers, verifiable rewards, and audits that separate real capability from shortcuts.
 - **Scientific AI agents:** agents that run real bioinformatics with typed state, provenance, human approval and cost control.
-- **Biological models and interpretability:** sequence and single-cell models, and what they learn inside.
+- **Biological models and interpretability:** Genome-scale metabolic network models, sequence and single-cell models, and what they learn inside.
 
 ### Selected work
 | Project | Result |
