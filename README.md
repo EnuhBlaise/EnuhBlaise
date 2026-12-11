@@ -26,4 +26,5 @@ Computational biologist and bioinformatics scientist. I build ML models, genome-
 ### My academic publications 
 - [Google Scholar](https://scholar.google.com/citations?user=Ip7mrm0AAAAJ)
 
-[Website](https://blaisemenuh.com) · [LinkedIn](https://www.linkedin.com/in/enuhblaisemanga) · [Google Scholar](https://scholar.google.com/citations?user=Ip7mrm0AAAAJ)
+
+[Website](https://blaisemenuh.com) · [LinkedIn](https://www.linkedin.com/in/enuhblaisemanga) 
