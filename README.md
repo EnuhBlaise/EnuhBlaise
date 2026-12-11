@@ -2,7 +2,6 @@
 I build the systems that show whether Mechanistic models and AI for biology is right, and make it right.
 Computational biologist and bioinformatics scientist. I build ML models, genome-scale metabolic models, bioinformatics pipelines, and AI for science tools at the intersection of biology and machine learning.
 
-My academic publications |[Google Scholar](https://scholar.google.com/citations?user=Ip7mrm0AAAAJ)|
 
 ### What I work on
 - **Biological sequences analysis:** analysing omics data.
@@ -22,5 +21,9 @@ My academic publications |[Google Scholar](https://scholar.google.com/citations?
 
 ### Writing
 - [What a Genome Language Model Learns](https://blaisemenuh.com/posts/dna-language-model-report.html)
+
+
+### My academic publications 
+- [Google Scholar](https://scholar.google.com/citations?user=Ip7mrm0AAAAJ)
 
 [Website](https://blaisemenuh.com) · [LinkedIn](https://www.linkedin.com/in/enuhblaisemanga) · [Google Scholar](https://scholar.google.com/citations?user=Ip7mrm0AAAAJ)
