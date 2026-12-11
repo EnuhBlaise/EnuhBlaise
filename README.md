@@ -1,9 +1,4 @@
-# Blaise-Manga-Enuh
-Some of the projects I have worked on.
-
 ## Blaise Manga Enuh
-**Principal Scientist, AI for Science**
-
 Computational biologist and bioinformatics scientist. I build ML models, genome-scale metabolic models, bioinformatics pipelines, and AI for science tools at the intersection of biology and machine learning.
 
 My academic publications |[Google Scholar](https://scholar.google.com/citations?user=Ip7mrm0AAAAJ)|
